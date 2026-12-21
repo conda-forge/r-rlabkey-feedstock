@@ -3,7 +3,7 @@
 
 package:
   name: r-rlabkey
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 542799bb4f7e65f73395db42253d3d92c9779a0f7448665fb89553d1e25cbf2e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
